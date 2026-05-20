@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rutas Andalucía — Cycling the South</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚑</span>
+        <span>Rutas <strong>Andalucía</strong></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#rides">Rides</a></li>
+        <li><a href="#conditions">Road Status</a></li>
+        <li><a href="#group-rides">Group Rides</a></li>
+        <li><a href="#gear">Gear</a></li>
+        <li><a href="#newsletter" class="btn-nav">Newsletter</a></li>
+      </ul>
+      <button class="nav-burger" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="hero-eyebrow">Cycling Southern Spain</p>
+      <h1 class="hero-title">Roads, Climbs &amp;<br/>Sierra Views</h1>
+      <p class="hero-sub">Real ride reports, road conditions, and gear notes<br/>from the mountains and coastlines of Andalusia.</p>
+      <div class="hero-cta">
+        <a href="#rides" class="btn btn-primary">Read the Rides</a>
+        <a href="#newsletter" class="btn btn-ghost">Get the Newsletter</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-n">24</span><span class="stat-l">Routes covered</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><span class="stat-n">8,400<small>m</small></span><span class="stat-l">Elevation logged</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><span class="stat-n">6</span><span class="stat-l">Upcoming group rides</span></div>
+    </div>
+  </header>
+
+  <!-- ── ROAD CONDITIONS ── -->
+  <section id="conditions" class="conditions-bar">
+    <div class="container conditions-inner">
+      <div class="conditions-label">
+        <span class="pulse"></span>
+        Live Road Status
+      </div>
+      <div class="conditions-feed" id="conditionsFeed">
+        <div class="condition condition--ok">
+          <span class="cond-icon">✓</span>
+          <span><strong>A-395 (Sierra Nevada)</strong> — Clear, light traffic. Pico Veleta open above 2,100 m.</span>
+        </div>
+        <div class="condition condition--warn">
+          <span class="cond-icon">⚠</span>
+          <span><strong>MA-3300 (Ronda sector)</strong> — Roadworks km 14–19, expect 20-min delays.</span>
+        </div>
+        <div class="condition condition--ok">
+          <span class="cond-icon">✓</span>
+          <span><strong>CA-9004 (Grazalema)</strong> — Perfect surface, no incidents.</span>
+        </div>
+      </div>
+      <span class="conditions-updated">Updated 12 min ago</span>
+    </div>
+  </section>
+
+  <!-- ── LATEST RIDES ── -->
+  <section id="rides" class="section rides-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Ride Reports</p>
+        <h2>Latest on the Road</h2>
+      </div>
+
+      <div class="rides-grid">
+
+        <!-- Featured ride -->
+        <article class="ride-card ride-card--featured">
+          <div class="ride-img" style="background-image:url('img/sierra-nevada-placeholder.jpg')">
+            <div class="ride-img-overlay"></div>
+            <span class="ride-tag">Latest</span>
+          </div>
+          <div class="ride-body">
+            <div class="ride-meta">
+              <span class="ride-date">May 10, 2026</span>
+              <span class="ride-distance">🚴 142 km · 2,900 m ↑</span>
+            </div>
+            <h3 class="ride-title">Sierra Nevada Loop — Capileira to Veleta and Back</h3>
+            <p class="ride-excerpt">The classic. Leave Capileira before dawn, hit the café in Güéjar Sierra for a second breakfast, and grind the endless switchbacks to the Veleta car park at 3,398 m. The descent through Pradollano rewards every metre of suffering.</p>
+            <div class="ride-stops">
+              <span class="stops-label">Key stops:</span>
+              <span class="stop-chip">Bar El Toril, Capileira</span>
+              <span class="stop-chip">Venta El Molinillo</span>
+              <span class="stop-chip">Mirador de Trevélez</span>
+            </div>
+            <a href="#" class="btn btn-outline">Full Report →</a>
+          </div>
+        </article>
+
+        <!-- Secondary rides -->
+        <article class="ride-card">
+          <div class="ride-img ride-img--sm" style="background-image:url('img/ronda-placeholder.jpg')">
+            <div class="ride-img-overlay"></div>
+          </div>
+          <div class="ride-body">
+            <div class="ride-meta">
+              <span class="ride-date">Apr 28, 2026</span>
+              <span class="ride-distance">🚴 88 km · 1,650 m ↑</span>
+            </div>
+            <h3 class="ride-title">Ronda Circular — White Villages &amp; Gorge Views</h3>
+            <p class="ride-excerpt">Ronda sits on a dramatic gorge and the roads out of it are equally theatrical. This loop catches Setenil, Olvera, and Zahara before looping back through the Serrania.</p>
+            <div class="ride-stops">
+              <span class="stop-chip">Bar La Farola, Setenil</span>
+              <span class="stop-chip">Panadería Zahara</span>
+            </div>
+            <a href="#" class="btn btn-outline">Full Report →</a>
+          </div>
+        </article>
+
+        <article class="ride-card">
+          <div class="ride-img ride-img--sm" style="background-image:url('img/grazalema-placeholder.jpg')">
+            <div class="ride-img-overlay"></div>
+          </div>
+          <div class="ride-body">
+            <div class="ride-meta">
+              <span class="ride-date">Apr 14, 2026</span>
+              <span class="ride-distance">🚴 67 km · 1,200 m ↑</span>
+            </div>
+            <h3 class="ride-title">Grazalema Natural Park — The Quiet Roads</h3>
+            <p class="ride-excerpt">The greenest corner of Andalusia. Cork oak forests, vultures overhead, and zero cars on a Tuesday morning. The Puerto de las Palomas is the high point — technically and scenically.</p>
+            <div class="ride-stops">
+              <span class="stop-chip">Jamonería Grazalema</span>
+              <span class="stop-chip">Bar El Torreón</span>
+            </div>
+            <a href="#" class="btn btn-outline">Full Report →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="rides-more">
+        <a href="#" class="btn btn-outline">All ride reports →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PHOTO STRIP ── -->
+  <section class="photo-strip">
+    <div class="photo-strip-inner">
+      <figure class="photo-item">
+        <div class="photo-placeholder" style="--hue:25">
+          <span>📷 Veleta Summit</span>
+        </div>
+      </figure>
+      <figure class="photo-item">
+        <div class="photo-placeholder" style="--hue:200">
+          <span>📷 Grazalema Gorge</span>
+        </div>
+      </figure>
+      <figure class="photo-item">
+        <div class="photo-placeholder" style="--hue:140">
+          <span>📷 White village descent</span>
+        </div>
+      </figure>
+      <figure class="photo-item">
+        <div class="photo-placeholder" style="--hue:350">
+          <span>📷 Sunrise on the A-395</span>
+        </div>
+      </figure>
+      <figure class="photo-item">
+        <div class="photo-placeholder" style="--hue:55">
+          <span>📷 Olive groves, Jaén</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── GROUP RIDES ── -->
+  <section id="group-rides" class="section group-rides-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Community</p>
+        <h2>Upcoming Group Rides</h2>
+        <p class="section-sub">Open to all fitness levels — just RSVP so we know how many café chairs to book.</p>
+      </div>
+
+      <div class="events-list">
+
+        <div class="event-card">
+          <div class="event-date-block">
+            <span class="event-month">MAY</span>
+            <span class="event-day">24</span>
+          </div>
+          <div class="event-body">
+            <div class="event-badges">
+              <span class="badge badge--medium">Medium</span>
+              <span class="badge badge--gravel">Gravel</span>
+            </div>
+            <h3 class="event-title">Alpujarras Morning Loop</h3>
+            <p class="event-detail">Start: Órgiva, 07:30 · 95 km · 2,100 m ↑ · Max 18 riders</p>
+            <p class="event-desc">Through the terraced hillside villages of Las Alpujarras. Moors, Christians, and a lot of altitude.</p>
+          </div>
+          <div class="event-action">
+            <span class="event-spots">11 spots left</span>
+            <a href="#newsletter" class="btn btn-primary btn-sm">RSVP via newsletter</a>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date-block">
+            <span class="event-month">JUN</span>
+            <span class="event-day">7</span>
+          </div>
+          <div class="event-body">
+            <div class="event-badges">
+              <span class="badge badge--hard">Hard</span>
+              <span class="badge badge--road">Road</span>
+            </div>
+            <h3 class="event-title">Veleta Sufferfest</h3>
+            <p class="event-detail">Start: Granada, 06:00 · 130 km · 3,200 m ↑ · Max 12 riders</p>
+            <p class="event-desc">We go all the way to the top. No excuses, only suffering and views. Packed lunch at the summit.</p>
+          </div>
+          <div class="event-action">
+            <span class="event-spots">4 spots left</span>
+            <a href="#newsletter" class="btn btn-primary btn-sm">RSVP via newsletter</a>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date-block">
+            <span class="event-month">JUN</span>
+            <span class="event-day">21</span>
+          </div>
+          <div class="event-body">
+            <div class="event-badges">
+              <span class="badge badge--easy">Easy</span>
+              <span class="badge badge--road">Road</span>
+            </div>
+            <h3 class="event-title">Costa del Sol Sunset Ride</h3>
+            <p class="event-detail">Start: Málaga, 18:00 · 55 km · 400 m ↑ · Open group</p>
+            <p class="event-desc">Midsummer evening along the coast. Flat, fast, and ends at a chiringuito in Fuengirola.</p>
+          </div>
+          <div class="event-action">
+            <span class="event-spots">Open</span>
+            <a href="#newsletter" class="btn btn-primary btn-sm">RSVP via newsletter</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GEAR ── -->
+  <section id="gear" class="section gear-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">What I Ride With</p>
+        <h2>Gear Notes</h2>
+        <p class="section-sub">No affiliate nonsense — just what actually works in Andalusian conditions.</p>
+      </div>
+
+      <div class="gear-grid">
+        <div class="gear-card">
+          <div class="gear-icon">🚲</div>
+          <h3>Bikes</h3>
+          <ul class="gear-list">
+            <li><strong>Canyon Endurace CF SL</strong> — main road bike, endurance geometry handles the rough patches</li>
+            <li><strong>Specialized Diverge</strong> — gravel days and forest tracks</li>
+          </ul>
+        </div>
+        <div class="gear-card">
+          <div class="gear-icon">👕</div>
+          <h3>Summer Kit</h3>
+          <ul class="gear-list">
+            <li><strong>Castelli Climber's 3.0 jersey</strong> — mesh back keeps you sane above 30 °C</li>
+            <li><strong>Assos Mille GT bib</strong> — long days demand good padding</li>
+            <li>Always a gilet for the Sierra descents — even in July it's cold at 3,000 m</li>
+          </ul>
+        </div>
+        <div class="gear-card">
+          <div class="gear-icon">🎒</div>
+          <h3>What's in the Bag</h3>
+          <ul class="gear-list">
+            <li>2× 750 ml bottles — dehydration hits fast in Andalusia</li>
+            <li>2× tubes, tyre levers, mini pump</li>
+            <li>Garmin Edge 1040 Solar — essential for mountain navigation</li>
+            <li>Sunscreen SPF50+ (not optional)</li>
+          </ul>
+        </div>
+        <div class="gear-card">
+          <div class="gear-icon">🍊</div>
+          <h3>Nutrition on the Road</h3>
+          <ul class="gear-list">
+            <li>Torta de aceite from a local bakery beats any energy bar</li>
+            <li>Café con leche every 40–50 km — this is Spain</li>
+            <li>Avoid riding between 13:00–17:00 in July/August</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gear-cta">
+        <p>Want a full kit recommendation for an upcoming trip?</p>
+        <a href="#newsletter" class="btn btn-primary">Ask in the newsletter →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEWSLETTER ── -->
+  <section id="newsletter" class="section newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-copy">
+          <p class="eyebrow" style="color: var(--accent)">Stay in the loop</p>
+          <h2>The Andalusia Cycling Newsletter</h2>
+          <ul class="nl-perks">
+            <li>✓ New ride reports every week</li>
+            <li>✓ Group ride invites before public announcements</li>
+            <li>✓ Road condition alerts for planned routes</li>
+            <li>✓ Gear picks and seasonal tips</li>
+          </ul>
+          <p class="nl-note">No spam. Unsubscribe any time. Usually one email per week, more when there's a trip happening.</p>
+        </div>
+        <div class="newsletter-form-wrap">
+          <form class="nl-form" id="newsletterForm">
+            <div class="nl-field">
+              <label for="nl-name">First name</label>
+              <input type="text" id="nl-name" placeholder="Ana" required />
+            </div>
+            <div class="nl-field">
+              <label for="nl-email">Email address</label>
+              <input type="email" id="nl-email" placeholder="ana@example.com" required />
+            </div>
+            <div class="nl-checkboxes">
+              <p class="nl-interest-label">I'm interested in:</p>
+              <label class="nl-check"><input type="checkbox" checked /> Road rides</label>
+              <label class="nl-check"><input type="checkbox" /> Gravel &amp; MTB</label>
+              <label class="nl-check"><input type="checkbox" checked /> Group rides</label>
+              <label class="nl-check"><input type="checkbox" /> Gear guides</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Subscribe — it's free</button>
+          </form>
+          <div class="nl-success" id="nlSuccess" hidden>
+            <span class="nl-success-icon">✓</span>
+            <strong>You're in!</strong>
+            <p>Check your inbox for a welcome email. First ride report lands next week.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⚑</span>
+        <strong>Rutas Andalucía</strong>
+        <p>Cycling the south of Spain — one climb at a time.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#rides">Ride Reports</a>
+          <a href="#conditions">Road Status</a>
+          <a href="#group-rides">Group Rides</a>
+          <a href="#gear">Gear</a>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <a href="#" class="social-link">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            Instagram
+          </a>
+          <a href="#" class="social-link">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            Twitter / X
+          </a>
+          <a href="#" class="social-link">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.21a8.27 8.27 0 004.84 1.55V7.32a4.85 4.85 0 01-1.07-.63z"/></svg>
+            Strava
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Rutas Andalucía · Made with ❤️ and leg pain in Granada</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
